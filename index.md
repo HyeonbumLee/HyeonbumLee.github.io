@@ -16,8 +16,8 @@ My research focuses on constructing secure cryptographic algorithms and studying
 
 # News
 
-- **(Dec 2026)** I will join the Division of Intelligent Information Security at Seoul Women’s University (서울여자대학교 지능정보보호학부) as an Assistant Professor on March 1, 2027.
-- 
+- **(Dec 2026)** I will join the Division of [Intelligent Information Security at Seoul Women’s University](https://security.swu.ac.kr/) (서울여자대학교 지능정보보호학부) as an Assistant Professor on March 1, 2027.
+  
 - **(Sep 2026)** One paper accepted at **Distributed Ledger Technologies: Research and Practice**.
   <br>*Trac2ZChain: Trackability and Traceability of Graph Data in Blockchain with Linkage Privacy*
   <br>Wenyi Tang, ***Hyeonbum Lee***, Changhao Chenli, Yanchen Liu, Jae Hong Seo, and Taeho Jung.
